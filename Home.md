@@ -15,7 +15,7 @@
     <artifactId>MiniGame</artifactId>
     <version>2.0-SNAPSHOT</version>
 ```
-请将 `2.0-SNAPSHOT` 换成最新的版本号。[![Release](https://jitpack.io/v/lss233/MiniGame.svg)](https://jitpack.io/#lss233/MiniGame)
+请将 `2.0-SNAPSHOT` 换成最新的版本号：[![Release](https://jitpack.io/v/lss233/MiniGame.svg)](https://jitpack.io/#com.lss233/MiniGame)
 
 3. 在你的插件的 `plugin.yml` 中加入如下语句:
 ```yaml
